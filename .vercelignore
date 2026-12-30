@@ -1,0 +1,25 @@
+# Files the Vercel CLI must not upload. The CLI does not read .gitignore,
+# and its built-in list only skips .env.local / .env.*.local.
+
+# Secrets (set them in Vercel → Settings → Environment Variables instead)
+.env
+.env.*
+!.env.example
+
+# Shop-PC print worker: runs locally, holds the service role key in its .env
+print-worker/
+
+# Archives of this folder: they contain the .env files excluded above
+*.zip
+
+# Manuscript, legacy prototype, screenshots and generated reports (not part of the app)
+Doc/
+.Doc/
+.docs/
+.reference/
+agent-prompt/
+.agent-prompt/
+Claude outputs/
+.Claude outputs/
+.claude/
+docs/agent-prompt/images/
